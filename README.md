@@ -2,7 +2,7 @@
 
 Desenvolvedor Full Stack Sênior, com mais de 15 anos criando produtos web com **React, Next.js, Vue, Angular, TypeScript, PHP, Drupal e WordPress**.
 
-📍 João Dourado, Bahia · Remoto
+📍 João Dourado, Bahia · São Paulo, SP · Remoto
 💼 Aberto a vagas Sênior de Front-end / Full Stack — remoto ou híbrido
 
 🔭 Trabalhando em: [Job Tracker](https://github.com/cassiodourado1/job-tracker-v2) e Crivo
