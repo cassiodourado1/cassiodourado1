@@ -1,9 +1,9 @@
-# Oii, eu sou o Cassio, Desenvolvedor Full Stack, amante de um bom café e fotografia
+# Oii, eu sou o Cassio, desenvolvedor full stack e amante de café e fotografia
 
-Com mais de 15 anos criando produtos web com **React, Next.js, Vue, Angular, TypeScript, PHP, Drupal e WordPress**.
+Com mais de 15 anos criando produtos web.
 
 📍 João Dourado, Bahia · São Paulo, SP · Remoto
-💼 Aberto a vagas Sênior de Front-end / Full Stack — remoto ou híbrido
+💼 Aberto a vagas sênior de front-end / full stack · remoto ou híbrido
 
 🔭 Trabalhando em: [Job Tracker](https://github.com/cassiodourado1/job-tracker-v2) e Crivo
 
