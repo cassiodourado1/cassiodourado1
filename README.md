@@ -1,4 +1,4 @@
-# Sou o Cassio, desenvolvedor full stack e amante de café e fotografia
+# Sou Cassio, desenvolvedor full stack e amante de café e fotografia
 
 Com mais de 15 anos criando produtos web.
 
