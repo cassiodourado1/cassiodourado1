@@ -1,6 +1,4 @@
-# Oii, eu sou o Cassio 👋
-
-**Desenvolvedor Full Stack, amante de um bom café e fotografia**
+# Oii, eu sou o Cassio, Desenvolvedor Full Stack, amante de um bom café e fotografia
 
 Com mais de 15 anos criando produtos web com **React, Next.js, Vue, Angular, TypeScript, PHP, Drupal e WordPress**.
 
