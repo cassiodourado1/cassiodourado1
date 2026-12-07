@@ -1,6 +1,8 @@
 # Oii, eu sou o Cassio 👋
 
-Desenvolvedor Full Stack Sênior, com mais de 15 anos criando produtos web com **React, Next.js, Vue, Angular, TypeScript, PHP, Drupal e WordPress**.
+**Desenvolvedor Full Stack, amante de um bom café e fotografia**
+
+Com mais de 15 anos criando produtos web com **React, Next.js, Vue, Angular, TypeScript, PHP, Drupal e WordPress**.
 
 📍 João Dourado, Bahia · São Paulo, SP · Remoto
 💼 Aberto a vagas Sênior de Front-end / Full Stack — remoto ou híbrido
